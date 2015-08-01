@@ -72,3 +72,7 @@ Welcome to the PingMyFood wiki!
       chinese cuisine -> 100.0;
 
    **Topic Model Built !**
+
+6. 16:14PM - The Cook Panel back-end with Ajax refresh completed and Final UI changes being made
+   The Foodie Page with Chat Room Feature - Started to build
+   Starting to build a Thrift Interface for the Topic Model to access Python code from PHP
