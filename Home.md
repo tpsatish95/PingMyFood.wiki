@@ -9,7 +9,7 @@ Welcome to the PingMyFood wiki!
 	      And setting up the business intelligent systems as talked about in the slides 
 2. 13:43PM - Login Page successfully created and decided on what topics to be learnt for the 
                   Trending Topics BI Model, Putting the model to training !
-3 .13:58PM - The Trending Topics BI Model is now being trained to work for only the following 
+3. 13:58PM - The Trending Topics BI Model is now being trained to work for only the following 
       set of topics (later can be made scalable)
       * Vegetarian 
       * Non Vegetarian
@@ -111,4 +111,4 @@ Welcome to the PingMyFood wiki!
     Aggregation of sentiment scores from different reviews into a overall rating score done.    
           
     Creating the **UI** and building the **Back-end** for the **Chat-room** for foodies in a particular locality. 
-    
+11. 22.53PM - Resolving the Database issues for Foodie redirect and trying to resolve the Thrift interface problem for the php code. (Some thrift library linking issues).
