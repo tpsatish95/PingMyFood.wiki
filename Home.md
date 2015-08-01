@@ -105,3 +105,10 @@ Welcome to the PingMyFood wiki!
    The Foodies page redirecting based on locality feature being implemented in UI
 
    Next step to build the Thrift interface to forward php calls to python for the sentiment based automatic food or cook rating system.
+
+10. 21.16PM - Thrift Python server and php client for ratings system coded, need to test them yet
+    
+    Aggregation of sentiment scores from different reviews into a overall rating score done.    
+          
+    Creating the **UI** and building the **Back-end** for the **Chat-room** for foodies in a particular locality. 
+    
