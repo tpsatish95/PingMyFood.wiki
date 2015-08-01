@@ -92,3 +92,16 @@ Welcome to the PingMyFood wiki!
    Started with building of the sentiment analysis engine, for automated scoring of the cooks or food items based on the reviews (using Yelp_Academic data set and finefoods.com data set for mining sentiments from food based review )
 
    Depending on the polarity, we score the cook and food items from 0 to 5.
+
+9. 19:37PM - The sentiment analyzer model was built from Food reviews data set described above.
+   
+   Given any review text, scores are given based on the sentiment from 0 to 5, to the cook or food item
+
+   1. * The dosa was crispy * - Score (4/5)
+   2. * The fish fry stinks * - Score (1/5)
+   3. * I chicken noodles tasted awful * - Score(0/5)
+   4. * The juice was not cold * - Score(1/5)
+   
+   The Foodies page redirecting based on locality feature being implemented in UI
+
+   Next step to build the Thrift interface to forward php calls to python.
