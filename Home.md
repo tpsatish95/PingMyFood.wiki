@@ -97,11 +97,11 @@ Welcome to the PingMyFood wiki!
    
    Given any review text, scores are given based on the sentiment from 0 to 5, to the cook or food item
 
-   1. * The dosa was crispy * - Score (4/5)
-   2. * The fish fry stinks * - Score (1/5)
-   3. * I chicken noodles tasted awful * - Score(0/5)
-   4. * The juice was not cold * - Score(1/5)
+   1. **The dosa was crispy** - Score (4/5)
+   2. **The fish fry stinks** - Score (1/5)
+   3. **I chicken noodles tasted awful** - Score(0/5)
+   4. **The juice was not cold** - Score(1/5)
    
    The Foodies page redirecting based on locality feature being implemented in UI
 
-   Next step to build the Thrift interface to forward php calls to python.
+   Next step to build the Thrift interface to forward php calls to python for the sentiment based automatic food or cook rating system.
