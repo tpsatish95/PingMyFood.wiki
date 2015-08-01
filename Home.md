@@ -19,6 +19,8 @@ Welcome to the PingMyFood wiki!
       * Spanish Cuisine
       * Indian Cuisine
       * Drinks / Beverages
+    
+      We use semantic word clusters and recursive hierarchical K-Means to build the topic model and google's Word2Vec for word feature vector. 
 
       Scalability issues of the ML algo not handled for now
       **The UI Part  - The Cooks Panel** is being designed
@@ -84,3 +86,9 @@ Welcome to the PingMyFood wiki!
    In Foodie page getLocality being designed
 
    Thrift for php to python calls coding done, but testing pending.
+
+8. 18.05PM - Setting up the local server for hosting the website from localhost.
+   
+   Started with building of the sentiment analysis engine, for automated scoring of the cooks or food items based on the reviews (using Yelp_Academic data set and finefoods.com data set for mining sentiments from food based review )
+
+   Depending on the polarity, we score the cook and food items from 0 to 5.
