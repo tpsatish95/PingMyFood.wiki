@@ -120,6 +120,9 @@ Welcome to the PingMyFood wiki!
 
     Both **Top Trending Topics** and **Automated Cook or Food Item Rating System** where tested without GUI and verified of the correctness.
 
-    Gensim modified to handle sentences, than just sentences (Gensim is one of the ML tools that is used for Top Trending topics prediction)
+    Gensim modified to handle sentences, than just words (Gensim is one of the ML tools that is used for Top Trending topics prediction)
     
     The **locality based cooks display** for each foodie was designed in the **UI** and **Back-end**.
+
+13. 1:46AM - Formatting Cooks display in the UI part and started with building the locality wise chat room.
+    **Setting up stuff needed to integrate the Top Trending Food, BI system with Chat room feed**
