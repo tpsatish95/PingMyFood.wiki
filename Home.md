@@ -112,3 +112,14 @@ Welcome to the PingMyFood wiki!
           
     Creating the **UI** and building the **Back-end** for the **Chat-room** for foodies in a particular locality. 
 11. 22.53PM - Resolving the Database issues for Foodie redirect and trying to resolve the Thrift interface problem for the php code. (Some thrift library linking issues).
+
+12. 01.08AM - Forgot to Log on time.
+    
+    Finally the bug with the thrift interface between php and python was fixed !
+    (Thrift Version Problem) and directory structure problem
+
+    Both **Top Trending Topics** and **Automated Cook or Food Item Rating System** where tested without GUI and verified of the correctness.
+
+    Gensim modified to handle sentences, than just sentences (Gensim is one of the ML tools that is used for Top Trending topics prediction)
+    
+    The **locality based cooks display** for each foodie was designed in the **UI** and **Back-end**.
