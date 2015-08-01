@@ -126,9 +126,13 @@ Welcome to the PingMyFood wiki!
 
 13. 1:46AM - Formatting Cooks display in the UI part and started with building the locality wise chat room.
     **Setting up stuff needed to integrate the Top Trending Food, BI system with Chat room feed**
-14. 2.45AM - Done with the locality based chatroom in both UI and Back-end
+
+14. 2:45AM - Done with the locality based chatroom in both UI and Back-end
     
     Added the project code to gitHub repo with Readme.
     [GitHub Repo](https://github.com/tpsatish95/PingMyFood)
 
     Now integrating the Top Trending Food BI with ChatRoom to predict the trending food items in the food network of that locality.
+15. 3:31AM - Integration of ChatRoom with Trend Analysis BI done, with thrift php calls being converted to python calls to the topic analysis modeler.
+
+    Some modifications to the UI are being made to make it look more elegant.
