@@ -136,3 +136,9 @@ Welcome to the PingMyFood wiki!
 15. 3:31AM - Integration of ChatRoom with Trend Analysis BI done, with thrift php calls being converted to python calls to the topic analysis modeler.
 
     Some modifications to the UI are being made to make it look more elegant.
+
+16. 4:15AM - The provision for the foodie to write out reviews has been incorporated in UI and the backend work is under progress.
+    
+    These reviews will serve as the data based on which the Cook or Foodie Rating module works; So the automated Cook or Foodie Rating BI model has been all set for integration with the ratings system, as and when reviews are written the star rating of the cook or food item is updated.
+
+    Integration part is yet to be done.
