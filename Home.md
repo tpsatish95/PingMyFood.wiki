@@ -1,66 +1,74 @@
 Welcome to the PingMyFood wiki!
 
-Team 1 -- Ping My Food - The Food Network
-IDEA - To develop a food network that facilitates the food surplus zones and food deficit zones to efficiently collaborate and route food resources, to minimize the food wastage and hence hunger deaths, and also to build the People’s Food Network, a social network for food that enables Food Sharing between foodies and cooks, where the users are You, Me and Everyone.
+**Team 1 -- Ping My Food - The Food Network**
+**IDEA** - To develop a food network that facilitates the food surplus zones and food deficit zones to efficiently collaborate and route food resources, to minimize the food wastage and hence hunger deaths, and also to build the People’s Food Network, a social network for food that enables Food Sharing between foodies and cooks, where the users are You, Me and Everyone.
 (refer slides link too for more info)
+[Google Slides Link](https://docs.google.com/presentation/d/1RGXqUKFrrVr56jXEJ8Xe85yLE1eiY1QM7t87K_ptzdk/edit?usp=sharing)
 
-12:30PM - Creating the login page for the website with four different type of users
+1. 12:30PM - Creating the login page for the website with four different type of users
 	      And setting up the business intelligent systems as talked about in the slides 
-13:43PM - Login Page successfully created and decided on what topics to be learnt for the 
+2. 13:43PM - Login Page successfully created and decided on what topics to be learnt for the 
                   Trending Topics BI Model, Putting the model to training !
-13:58PM - The Trending Topics BI Model is now being trained to work for only the following 
+3 .13:58PM - The Trending Topics BI Model is now being trained to work for only the following 
       set of topics (later can be made scalable)
-Vegetarian
-Non Vegetarian
-Desserts
-Italian Cuisine
-Chinese Cuisine
-Spanish Cuisine
-Indian Cuisine
-Drinks / Beverages
-Scalability issues of the ML algo not handled for now
-The UI Part  - The Cooks Panel is being designed
+      * Vegetarian 
+      * Non Vegetarian
+      * Desserts
+      * Italian Cuisine
+      * Chinese Cuisine
+      * Spanish Cuisine
+      * Indian Cuisine
+      * Drinks / Beverages
 
-14:42PM - The base model obtained, but seeds falsely considered, reassigning topic seeds, putting to training again! (removing “Desserts” from list, due to noisy predictions)
-Current Output:  
+      Scalability issues of the ML algo not handled for now
+      **The UI Part  - The Cooks Panel** is being designed
 
-1 - the ravioli's taste really sucks
-Category: desserts | Composition: 100.0
-Finer Category Compositions:
-desserts -> 100.0;
+4. 14:42PM - The base model obtained, but seeds falsely considered, reassigning topic seeds, putting to training again! (removing “Desserts” from list, due to noisy predictions)
+** Current Output: ** 
+   1. the ravioli's taste really sucks
+      
+      Category: desserts | Composition: 100.0
+      Finer Category Compositions:
+      desserts -> 100.0;
 
-2 - the vodka was awesome
-Category: beverages | Composition: 100.0
-Finer Category Compositions:
-beverages -> 36.3187483261;
-beverage -> 32.9061255275;
-cocktails -> 30.7751261464;
+   2. the vodka was awesome
+      
+      Category: beverages | Composition: 100.0
+      Finer Category Compositions:
+      beverages -> 36.3187483261;
+      beverage -> 32.9061255275;
+      cocktails -> 30.7751261464;
 
-3 - the fish tastes better
-Category: meat food| Composition: 100.0
+   3. the fish tastes better
+      
+      Category: meat food| Composition: 100.0
 
-AND
-Backend for Cooks Panel being developed - for Asynchronous page updation
-14:51PM - The model was build again and problem rectified
+   **AND**
 
-1- the ravioli's taste really sucks
-Category: italian food | Composition: 40.4602677598
-Finer Category Compositions:
-italian food -> 52.4480171303;
-pasta -> 47.5519828697;
+   Back-end for **Cooks Panel** being developed - for **Asynchronous page** updation
 
-Category: beverages | Composition: 39.7635273318
-Finer Category Compositions:
-drinks -> 50.3361166419;
-carbonated -> 49.6638833581;
+5. 14:51PM - The model was build again and problem rectified
 
-Category: meat food | Composition: 19.7762049084
-Finer Category Compositions:
-meat food -> 100.0;
+   1. the ravioli's taste really sucks
+      
+      Category: italian food | Composition: 40.4602677598
+      Finer Category Compositions:
+      italian food -> 52.4480171303;
+      pasta -> 47.5519828697;
 
-2- the noodles was spicy
-Category: chinese cuisine | Composition: 100.0
-Finer Category Compositions:
-chinese cuisine -> 100.0;
+      Category: beverages | Composition: 39.7635273318
+      Finer Category Compositions:
+      drinks -> 50.3361166419;
+      carbonated -> 49.6638833581;
 
-Topic Model Built !
+      Category: meat food | Composition: 19.7762049084
+      Finer Category Compositions:
+      meat food -> 100.0;
+
+   2. the noodles was spicy
+      
+      Category: chinese cuisine | Composition: 100.0
+      Finer Category Compositions:
+      chinese cuisine -> 100.0;
+
+   **Topic Model Built !**
