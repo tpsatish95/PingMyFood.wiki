@@ -74,5 +74,13 @@ Welcome to the PingMyFood wiki!
    **Topic Model Built !**
 
 6. 16:14PM - The Cook Panel back-end with Ajax refresh completed and Final UI changes being made
+   
    The Foodie Page with Chat Room Feature - Started to build
+   
    Starting to build a Thrift Interface for the Topic Model to access Python code from PHP
+
+7. 17.23PM - The Cook page completed fully
+             
+   In Foodie page getLocality being designed
+
+   Thrift for php to python calls coding done, but testing pending.
