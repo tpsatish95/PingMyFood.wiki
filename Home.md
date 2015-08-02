@@ -165,3 +165,7 @@ Welcome to the PingMyFood wiki!
 21. 10.46AM - Reviewing the B-Model and Giving final touches to the UI, the final prototype.
 
 22. 12.16PM - B-Model Finalized and Testing the prototype.
+
+23. 12.40PM - We are done with the basic model !! That's it for now, and Thanks for being tuned in !
+    This really was a great environment for us to get the wheels of our Start-Up rolling.
+    All your inputs were really valuable ! :)
