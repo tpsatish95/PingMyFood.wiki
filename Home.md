@@ -163,3 +163,5 @@ Welcome to the PingMyFood wiki!
     We have decided to limit our prototype to one half of the system as the other half of **Surplus food routing and networking** shares the same UI but with different user fields and not does not involve any BI models, we are concentrating on the UI of the current system.
 
 21. 10.46AM - Reviewing the B-Model and Giving final touches to the UI, the final prototype.
+
+22. 12.16PM - B-Model Finalized and Testing the prototype.
