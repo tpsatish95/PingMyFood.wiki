@@ -154,3 +154,7 @@ Welcome to the PingMyFood wiki!
     With this the back-end code for one half of the system, **Food Sharing and The People's Food Network** has been completed. 
 
     We still have a lot of UI refinement to be done to make it look much better.
+
+19. 7.54AM - Real time locality based food trend update has been implemented.
+    
+    Still working on the UI refinement part !
