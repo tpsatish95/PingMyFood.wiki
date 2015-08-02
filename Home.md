@@ -142,3 +142,9 @@ Welcome to the PingMyFood wiki!
     These reviews will serve as the data based on which the Cook or Foodie Rating module works; So the automated Cook or Foodie Rating BI model has been all set for integration with the ratings system, as and when reviews are written the star rating of the cook or food item is updated.
 
     Integration part is yet to be done.
+
+17. 6:09AM -The Reviews posting part is done in the backend too, need to fix some UI.
+    
+    The automated Star rating part has been integrated with PHP through thrift and converted python calls to php calls. Now dynamic DB updation and Star rating display is being worked on.
+      
+    And had some sleep!
