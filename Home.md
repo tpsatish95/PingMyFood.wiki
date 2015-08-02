@@ -148,3 +148,9 @@ Welcome to the PingMyFood wiki!
     The automated Star rating part has been integrated with PHP through thrift and converted python calls to php calls. Now dynamic DB updation and Star rating display is being worked on.
       
     And had some sleep!
+
+18. 7:05AM - **The automated rating BI has been integrated completely with the UI** and DB dynamic updation also taken care of.
+    
+    With this the back-end code for one half of the system, **Food Sharing and The People's Food Network** has been completed. 
+
+    We still have a lot of UI refinement to be done to make it look much better.
