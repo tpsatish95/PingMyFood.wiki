@@ -1,1 +1,1 @@
-Out of the blue Coderz - PingMyFood
+OutoftheBlue Inc. - PingMyFood
